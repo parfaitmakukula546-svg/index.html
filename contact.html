@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Province du Nord-Kivu</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">NORD-KIVU • RDC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="presentation.html">Présentation</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tourisme.html">Tourisme & Nature</a></li>
+                    <li class="nav-item"><a class="nav-link" href="economie.html">Économie</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header text-center">
+        <div class="container">
+            <h1 class="fw-bold">Nous Contacter</h1>
+            <p class="lead mb-0">Informations administratives et formulaire de renseignement</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="row g-5">
+            <!-- Coordonnées -->
+            <div class="col-lg-5">
+                <div class="card p-4 h-100 bg-light">
+                    <h3 class="fw-bold mb-4">Coordonnées Provinciales</h3>
+                    <p><strong>Adresse :</strong><br>Gouvernorat de la Province du Nord-Kivu<br>Avenue du Lac, Commune de Goma<br>Ville de Goma, RD Congo</p>
+                    <p><strong>Téléphone :</strong><br>+243 990 000 000</p>
+                    <p><strong>Courriel :</strong><br>info@nordkivu-rdc.cd</p>
+                    <p><strong>Heures d'ouverture :</strong><br>Lundi au Vendredi : 08h00 – 16h00</p>
+                </div>
+            </div>
+
+            <!-- Formulaire statique (maquette) -->
+            <div class="col-lg-7">
+                <div class="card p-4">
+                    <h3 class="fw-bold mb-3">Envoyer un message</h3>
+                    <div class="alert alert-info small" role="alert">
+                        <strong>Note :</strong> Conformément aux consignes du projet statique, ce formulaire est une maquette visuelle sans traitement serveur.
+                    </div>
+                    <form action="#" method="get">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nom" class="form-label">Nom complet</label>
+                                <input type="text" class="form-control" id="nom" placeholder="Ex : Jean Mukendi" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Adresse Email</label>
+                                <input type="email" class="form-control" id="email" placeholder="nom@exemple.com" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="sujet" class="form-label">Objet de la demande</label>
+                                <select class="form-select" id="sujet">
+                                    <option selected>Renseignement touristique</option>
+                                    <option>Investissement et économie</option>
+                                    <option>Information administrative</option>
+                                    <option>Autre demande</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Votre message</label>
+                                <textarea class="form-control" id="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="button" class="btn btn-custom w-100">Envoyer le message (Maquette)</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5 class="text-white fw-bold">Portail de la Province du Nord-Kivu</h5>
+                    <p class="small">Projet académique — Université de Kinshasa (UNIKIN), L2 LMD Informatique .</p>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6 class="text-white fw-bold">Navigation</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="presentation.html">Présentation</a></li>
+                        <li><a href="tourisme.html">Tourisme & Nature</a></li>
+                        <li><a href="economie.html">Économie</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-3">
+                    <h6 class="text-white fw-bold">Contact rapide</h6>
+                    <p class="small mb-1">Goma, Nord-Kivu, RD Congo</p>
+                    <p class="small mb-0">Email : contact@nordkivu-rdc.cd</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <p class="text-center small mb-0">&copy; 2026-2027 Groupe Étudiants UNIKIN - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
