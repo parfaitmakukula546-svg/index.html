@@ -44,7 +44,7 @@ main {
 /* Bannière Hero (Accueil) */
 .hero-section {
     background: linear-gradient(rgba(27, 67, 50, 0.75), rgba(27, 67, 50, 0.75)),
-               ('url(Photos/decouverte de Nord-Kivu.jpeg)') center/cover no-repeat;
+               ('url(decouverte de Nord-Kivu.jpeg)') center/cover no-repeat;
     color: white;
     padding: 110px 0;
 }
